@@ -1,4 +1,6 @@
-## La Belle Époque: Scramble For Africa
+## La Belle Époque:
+
+### Scramble For Africa
 
 A premium quality, aesthetic wallpapers for every moment of your life.
 
