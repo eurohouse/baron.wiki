@@ -1,7 +1,0 @@
-## Welcome Page
-
-### Introduction
-
-Welcome to the Eurohouse La Belle Époque: Fin de Siècle wiki on GitHub! The wallpaper collection contains only high-quality, realistic 4K UHD images with cool color palette. This collection is generally introduced with European wallpapers. The collection is introduced with coloured high-definition wallpapers.
-
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.collage.png?raw=true)
