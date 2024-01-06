@@ -28,4 +28,4 @@ After the members of nobility have already visited the Paris Opera and was sight
 
 ### 007: The World is Not Enough
 
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.002.08.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.002.15.png?raw=true)
