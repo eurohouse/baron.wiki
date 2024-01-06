@@ -1,23 +1,13 @@
 ## La Belle Époque
 
-A premium quality, aesthetic wallpapers for every moment of your life. Brought on to you by Eurohouse.
+The first series in this collection are introduced with various photos of places in Europe, including some elegant European mansions interiors, photos of natural landscapes in Europe, photos of Paris and other cities across Europe. Some honorable mentions also include the Alps in Switzerland and Austria.
 
-The wallpaper collection contains only high-quality, realistic 4K UHD images with cool color palette. This collection is generally introduced with European wallpapers.
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.20.png?raw=true)
 
-### Fin de Siècle
+The second series in this collection are introduced with the scenes of the life of European royalty and aristocracy. During the whole series, the members of European nobility would lounge together in the Orient Express train, occassionally visiting some cultural landmarks and interesting places in Europe while getting of a train.
 
-The whole background collection is introduced with various photos of places in Europe and some other parts of the world made in cool color palette.
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.001.05.png?raw=true)
 
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.collage.png?raw=true)
+After the members of nobility have already visited the Paris Opera and was sightseeing the Louvre Museum at the night, they hop on the Orient Express train again and ride together until the morning, when they get off the train again to visit ancient temple in a forest, organise a banquet, then again sightseeing Paris, dwell through the history of European kingdoms and empires, then walk down the street of Paris and were preparing for the luxurious gala in a palace that was planned in the late evening by them. While the nobility were preparing for the gala night, some of us were waiting for it while visiting the Cliffe Castle Museum in England. This evening would be fascinating!
 
-### Colonization
-
-The whole background collection is introduced with the historical photography of various places Europe and other parts of the world in black and white.
-
-![Collage](https://github.com/eurohouse/cachet/blob/main/cachet.collage.png?raw=true)
-
-### Victorian Era
-
-The whole background collection is introduced with the moments of European history of the early 19th - early 20th century, known to the history as the Victorian Era, containing photos of various places, mansions, scenes of the high society and royalty, La Belle Époque Paris and some romantic places across Europe.
-
-![Collage](https://github.com/eurohouse/epoque/blob/main/epoque.collage.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.001.21.png?raw=true)
