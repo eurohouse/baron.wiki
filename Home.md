@@ -2,7 +2,7 @@
 
 The first series in this collection are introduced with various photos of places in Europe, including some elegant European mansions interiors, photos of natural landscapes in Europe, photos of Paris and other cities across Europe. Some honorable mentions also include the Alps in Switzerland and Austria.
 
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.20.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.22.png?raw=true)
 
 The second series in this collection are introduced with the scenes of the life of European royalty and aristocracy. During the whole series, the members of European nobility would lounge together in the Orient Express train, occassionally visiting some cultural landmarks and interesting places in Europe while getting of a train.
 
